@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx create-next-app@latest . --typescript --tailwind --app --no-src-dir --import-alias \"@/*\" --eslint)",
+      "Bash(npm init:*)",
+      "Bash(npm install:*)",
+      "Bash(npx tailwindcss:*)",
+      "Bash(npm run dev:*)",
+      "Bash(timeout 10 bash:*)",
+      "Bash(timeout 20 bash:*)",
+      "Bash(timeout 30 bash:*)",
+      "Bash(taskkill:*)",
+      "Bash(nul)",
+      "Bash(npx shadcn@latest init:*)",
+      "Bash(npx shadcn@latest add button card input label dialog badge table separator alert)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
